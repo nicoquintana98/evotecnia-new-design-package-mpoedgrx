@@ -1,0 +1,29 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "evotecnia-new-design-package-mpoedgrx",
+  "title": "Evotecnia New Design Package",
+  "version": "0.1.0",
+  "description": "Reusable Open Design package for generating Evotecnia-branded websites, dashboards, app interfaces, and sales/support surfaces. It preserves the official Evotecnia identity while giving future agents practical tokens, pr",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  },
+  "plugin": {
+    "repo": "https://github.com/nicoquintana98/evotecnia-new-design-package-mpoedgrx"
+  },
+  "homepage": "https://github.com/nicoquintana98/evotecnia-new-design-package-mpoedgrx",
+  "author": {
+    "url": "https://github.com/nicoquintana98"
+  }
+}
